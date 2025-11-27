@@ -1,0 +1,45 @@
+.repo-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.repo-card {
+  border: 1px solid #e1e4e8;
+  border-radius: 6px;
+  padding: 16px;
+  background: #fff;
+  transition: transform 0.2s;
+}
+
+.repo-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.repo-header {
+  display: flex;
+  justify_content: space-between;
+  align-items: center;
+}
+
+.repo-header a {
+  text-decoration: none;
+  color: #0366d6;
+}
+
+.repo-stats {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: #586069;
+}
+
+.repo-description {
+  color: #586069;
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
